@@ -1,0 +1,14 @@
+{
+  "plugins": ["@trivago/prettier-plugin-sort-imports"],
+  "importOrderParserPlugins": ["typescript", "decorators"],
+  "importOrder": [
+    "^(node:.*|fs|path|url)$",
+    "^@[a-z]",
+    "^[a-z]",
+    "^../",
+    "^./",
+    "^[./]"
+  ],
+  "importOrderSeparation": false,
+  "importOrderSortSpecifiers": true
+}
